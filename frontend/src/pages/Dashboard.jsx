@@ -5,6 +5,8 @@ import axios from "axios";
 import Navbar from "../component/Navbar";
 import EmployeeForm from "../component/EmployeeForm";
 
+
+const API_URL = import.meta.env.VITE_API_URL;
 function Dashboard({ user, onLogout }) {
 
     const [employees, setEmployees] = useState([]);
